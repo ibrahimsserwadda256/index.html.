@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | St. Peters Mateete C.O.U Primary School</title>
+
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Global Styles */
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      text-align: center; /* ✅ Center all text globally */
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-image: url(images/CH.jpg);
+      background-size: cover;
+      background-position: left;
+      z-index: 1000;
+      padding: 30px 0;
+    }
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      justify-content: center; /* Center nav links */
+      flex-wrap: wrap;
+    }
+
+    .navbar li {
+      margin: 0 20px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #7406
+    }
+
+    /* Hero Section */
+    .hero {
+      background-image: url(images/OV.jpg); /* Replace with your background image */
+      background-size: cover;
+      background-position: center;
+      color:yellow;
+      padding: 180px 20px 100px;
+      position: relative;
+    }
+
+    .hero-content h1 {
+      font-size: 2rem;
+      letter-spacing: 2px;
+        }
+
+   .motto {
+    font-style: oblique;
+      margin: 30px 0 30px;
+      color:black;
+      font-size:xx-large;
+      background-color: aliceblue;
+      border-radius: 80%;
+    }
+
+    .logo {
+      width: 100px;
+      height: auto;
+      margin-bottom: 20px;
+      text-align: center;
+  }
+    .join {
+      font-size: 1.5rem;
+      background-color: purple;
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      color: yellow;
+    }
+    /* Decorative Lines */
+    .lines {
+      position: relative;
+      height: 20px;
+    }
+
+    .line {
+      position: absolute;
+      top: 0;
+      width: 25%;
+      height: 2px;
+      background:white;
+    }
+
+    .left {
+      left: 0;
+      transform: scale3d();
+    }
+
+    .right {
+      right: 0;
+      transform: scale3d()
+    }
+
+    .divider {
+      border: none;
+      height: 3px;
+      background: black;
+      width: 60%;
+      margin: 0 auto;
+    }
+          /* Welcome Section */
+    .welcome {
+      background-color:purple; /* Pale purple */
+      padding: 60px 20px;
+    }
+  .image-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: purple;
+      border-radius: 10px;
+      width: 250px;
+      padding: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card p {
+      margin-top: 10px;
+      color: purple;
+      font-weight: bold;
+      text-align: center; /* Extra assurance */
+    }
+ /* About Section */
+        .about-section {
+            text-align: center;
+            padding: 50px 20px;
+            background-color:white;
+            margin: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .about-section h2 {
+            color: purple;
+            margin-bottom: 10px;
+        }
+
+        .about-section p {
+            font-size: 18px;
+            color: #140707;
+        }
+       .course-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: plum;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .course-table th, 
+        .course-table td {
+            padding: 1rem;
+            text-align: left;
+            border: 1px solid #500404;
+        }
+
+        .course-table th {
+            background-color: #5b2c91;
+            color: white;
+        }
+
+        .course-table tr:nth-child(even) {
+            background-color:plum;
+        }
+
+        .course-table tr:hover {
+            background-color:purple;
+        }
+        
+    .image-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      width: 250px;
+      padding: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      height: 160px;
+      object-fit: cover;
+    }
+     .card p {
+      margin-top: 10px;
+      color: #5b2c91;
+      font-weight: bold;
+      text-align: center;
+     }
+    /* Footer */
+    footer {
+      background: #5b2c91;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      width: 100%;
+      margin-top: 40px;
+    }
+    </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <heabody>
+ der>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="About.html">ABOUT</a></li>
+        <li><a href="Admissions.html">ADMISSIONS</a></li>
+        <li><a href="Gallery.html">GALLERY</a></li>
+        <li><a href="Contacts.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+     <img src="images/log.jpg" alt="School Logo" class="logo"> <h1 style="background-color: purple;">ST. PETERS MATEETE C.O.U PRIMARY SCHOOL</h1>
+      <p class="motto">"Work Hard For Progress"</p>
+      
+      <h2 class="join">Join Us Now</h2>
+    </div>
+
+    <!-- Slant Lines and Divider -->
+    <div class="lines">
+      <div class="line left"></div>
+      <div class="line right"></div>
+    </div>
+    <hr class="divider">
+  </section> 
+<h2 style="background-color: purple;color: yellow;">ABOUT US</h2>
+   <div class="about-section">
+            <p style="text-align: left;"><strong>We are:</strong> ST. PETERS MATETE C.O.U PRIMARY SCHOOL<br>
+        <strong>Our Motto:</strong> Work Hard For Progress<br>
+        <strong>Our Location:</strong> Mateete Parish, Uganda<br>
+        <strong>Our Mission:</strong> To Provide Quality Education And Produce Quality Citizens.<br>
+        <strong>Our Vision:</strong> To Produce Citizens Who Are Socially,Physically,Intellectually And Morally Upright</p>
+         <h2 class="main-header" style="color:purple;"><u>PLE Results For The Past 4Years</h2></u>
+        <table class="course-table">
+            <thead>
+                <tr>
+                    <th style="color:yellow;">No.</th>
+                    <th style="color:yellow;">ACADEMIC 2YEARS</th>
+                    <th style="color:yellow;">FIRST GRADES</th>
+                    <th style="color:yellow;">SECOND GRADE</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1.</td>
+                    <td>2024</td>
+                    <td>45</td>
+                    <td>25</td>
+                </tr>
+                <tr>
+                    <td>2.</td>
+                    <td>2023</td>
+                    <td>53</td>
+                    <td>22</td>
+                </tr>
+                <tr>
+                    <td>3.</td>
+                    <td>2022</td>
+                    <td>65</td>
+                    <td>18</td>
+                </tr>
+                <tr>
+                    <td>4.</td>
+                    <td>2021</td>
+                    <td>76</td>
+                    <td>12</td>
+                </tr>
+            </tbody>
+        </table>
+       
+    </div>
+  </style>
+     <p><h4 style="background-color: purple;color: yellow;">ABOUT GAMES AND SPORTS </h2></p>
+       <p style="text-align: calc(40);">*We participate in both mind and physical games<br>
+          *We benefitably compete at all levels<br>
+          *We organise inter-club competitions<br>
+          *We organise inter-house competitions<br>
+          *We organise gallas with other communities<br>
+          *We have celebrated many victories at all levels<br>
+       </p>
+       <section>
+       <p><h4 style="background-color: purple;color: yellow;">AREAS OF PARTICIPATION</h4></p>
+       <p>*Football
+          *Netball<br>
+          *Basket ball
+          *Volley<br>
+          *Running
+          *Gymnastics<br>
+          *Athletics</p>
+        <section style="background-color: #5b2c91;color: yellow;"> <p><h4> MESSAGE OF OB's AND OG's REPRESENTATIVES</h4></p>  
+       </section>
+        <section style="background-color:purple;">
+       <div class="image-row">
+      <div style="background-color: white;" class="card">
+        <img src="images/okkkkkk.jpg">
+       <u><p style="color: purples;"><h4>THE OLD BOY</h4></p></u>
+        <p style="text-align: left;color:black;">I Sserwadda Ibrahim,"I express my deep appreciation for the school's continued commitment to excellence.May we always uphold its tradition and values wherever we go"</p>
+      </div>
+      <div style="background-color:white;" class="card">
+        <img src="images/og.jpg">
+        <u><p style="color: yellow;"><h4>THE OLD GIRL</h4></p></u>
+        <p style="text-align: left;color:black;">I Nayiga Jackline,on behalf of Old girl's community,"This school gave us not just knowledge but character,friendship and purpose.I will always be greatful to be part of its story</p>
+      </div>
+    
+  <!-- Footer -->
+<footer>
+  <p>St. Peters Mateete C.O.U Primary School</p>
+  <p>&copy; <span id="year"></span> All Rights Reserved.</p>
+</footer>
+
+  <script>
+    // Auto-update current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

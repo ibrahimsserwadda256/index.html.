@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | St. Peters Mateete C.O.U Primary School</title>
+
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Global Styles */
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      text-align: center; /* ✅ Center all text globally */
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-image: url(images/CH.jpg);
+      background-size: cover;
+      background-position: left;
+      z-index: 1000;
+      padding: 30px 0;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      justify-content: center; /* Center nav links */
+      flex-wrap: wrap;
+    }
+
+    .navbar li {
+      margin: 0 20px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #7406f9;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-image: url(images/OV.jpg); /* Replace with your background image */
+      background-size: cover;
+      background-position: center;
+      color:black;
+      padding: 180px 20px 100px;
+      position: relative;
+    }
+
+    .hero-content h1 {
+      font-size: 2rem;
+      letter-spacing: 2px;
+    }
+
+  .motto {
+    font-style: oblique;
+      margin: 30px 0 30px;
+      color:black;
+      font-size:xx-large;
+      background-color: white;
+      border-radius: 80%;
+    }
+
+    .logo {
+      width: 100px;
+      height: auto;
+      margin-bottom: 20px;
+      text-align: center;
+      color: purple;
+        }
+    .join {
+      font-size: 1.5rem;
+      background-color: purple;
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      color: yellow;
+    }
+
+    /* Decorative Lines */
+    .lines {
+      position: relative;
+      height: 20px;
+    }
+
+    .line {
+      position: absolute;
+      top: 0;
+      width: 25%;
+      height: 2px;
+      background: white;
+    }
+
+    .left {
+      left: 0;
+      transform: scale3d();
+    }
+
+    .right {
+      right: 0;
+      transform: scale3d()
+    }
+
+    .divider {
+      border: none;
+      height: 3px;
+      background: black;
+      width: 60%;
+      margin: 0 auto;
+    }
+
+    /* Welcome Section */
+    .welcome {
+      background-color:purple; /* Pale purple */
+      padding: 60px 20px;
+    }
+
+    .welcome-box {
+      background:white;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 0 auto 40px;
+      display: inline-block;
+      max-width: 700px;
+    }
+
+    .welcome-box h2 {
+      color: white;
+      margin-bottom: 10px;
+    }
+
+    .image-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      width: 250px;
+      padding: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card p {
+      margin-top: 10px;
+      color: purple;
+      font-weight: bold;
+      text-align: center; /* Extra assurance */
+    }
+
+    /* Footer */
+    footer {
+      background: #5b2c91;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      width: 100%;
+      margin-top: 40px;
+    }
+     /* Gallery Section */
+.gallery-section {
+  background-color: purple;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.gallery-section h2 {
+  font-size: 28px;
+  color:purple;
+  margin-bottom: 40px;
+  background-color:purple;
+  display: inline-block;
+  padding: 10px 30px;
+  border-radius: 10px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  justify-items: center;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 250px;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <heabody>
+ der>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="About.html">ABOUT</a></li>
+        <li><a href="Admissions.html">ADMISSIONS</a></li>
+        <li><a href="Gallery.html">GALLERY</a></li>
+        <li><a href="Contacts.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div hero-content>
+     <img src="images/log.jpg" alt="School Logo" class="logo"> <h1 style="background-color: purple; color: yellow;">ST. PETERS MATEETE C.O.U PRIMARY SCHOOL</h1>
+      <p class="motto">"Work Hard For Progress"</p>
+      
+      <h2 class="join">Join Us Now</h2>
+    </div>
+   
+
+    <!-- Slant Lines and Divider -->
+    <div class="lines">
+      <div class="line left"></div>
+      <div class="line right"></div>
+    </div>
+    <hr class="divider">
+  </section>
+
+
+<!-- Gallery Section -->
+<section class="gallery-section">
+  <h2 style="color: white;">OUR GALLERY</h2>
+  <div class="gallery">
+    <img src="images/FT.jpg" alt="Gallery Image 1">
+    <img src="images/fff.jpg" alt="Gallery Image 2">
+    <img src="images/EX.jpg" alt="Gallery Image 3">
+    <img src="images/PP.jpg" alt="Gallery Image 4">
+    <img src="images/OV.jpg" alt="Gallery Image 5">
+    <img src="images/CH.jpg" alt="Gallery Image 6">
+    <img src="images/CH+.jpg" alt="Gallery Image 7">
+    <img src="images/dn.jpg" alt="Gallery Image 8">
+     <img src="images/PPP.jpg" alt="Gallery Image 9">
+    <img src="images/ww.jpg" alt="Gallery Image 10">
+    <img src="images/ftt.jpg" alt="Gallery Image 11">
+    <img src="images/HHH.jpg" alt="Gallery Image 12">
+    <img src="images/TR3.jpg" alt="Gallery Image 13">
+    <img src="images/sir.jpg" alt="Gallery Image 14">
+    <img src="images/XX.jpg" alt="Gallery Image 15">
+    <img src="images/YY.jpg" alt="Gallery Image 16">
+    <img src="images/UU.jpg" alt="Gallery Image 17">
+    <img src="images/GD2.jpg" alt="Gallery Image 18">
+    <img src="images/SWT.jpg" alt="Gallery Image 19">
+    <img src="images/GD.jpg" alt="Gallery Image 20">
+    <img src="images/NS.jpg" alt="Gallery Image 21">
+    <img src="images/TL.jpg" alt="Gallery Image 22">
+    <img src="images/GM.jpg" alt="Gallery Image 23">
+    <img src="images/SIT.jpg" alt="Gallery Image 24">
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>St. Peters Mateete C.O.U Primary School</p>
+  <p>&copy; <span id="year"></span> All Rights Reserved.</p>
+</footer>
+
+<!-- JavaScript to show current year -->
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
